@@ -1,0 +1,9 @@
+global:
+  check_interval: 300      # 检查间隔（秒），建议不低于300秒（5分钟）
+  random_jitter: 60        # 随机延迟（秒），避免被识别为爬虫
+
+targets:
+  - name: "示例目标 - 价格监控"
+    url: "https://example.com/product/123" # 替换为你要监控的网页URL
+    selector: ".product-price"             # 替换为你要监控的内容的CSS选择器
+    webhook_url: "你的Webhook地址"         # 替换为你的通知Webhook地址（如Discord, 钉钉, Telegram等）
